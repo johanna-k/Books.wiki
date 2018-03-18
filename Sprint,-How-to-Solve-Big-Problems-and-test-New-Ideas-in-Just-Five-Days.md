@@ -141,6 +141,6 @@ Take 20 minutes for each person to review notes and jot down their own notes. Th
 * Keep the story 15 min or less
 * Keep the team from inventing new ideas.
 * Work towards quick resolution. When needed use the decider.
-## Thursday: Fake it, create a realistic prototype
+# Thursday: Fake it, create a realistic prototype
 * Build just enough to learn, not more
 * Must appear real. Too flimsy and testers will try to help and invent solutions.
