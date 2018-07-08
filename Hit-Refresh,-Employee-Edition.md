@@ -5,8 +5,11 @@ If there's a CEO who has overcome obstacles and maintained a positive outlook, i
 > ...perhaps the number one thing that leaders have to do: to bolster the confidence of the people you're leading (pg. 40) 
 
 > ...we must discover what would be lost in the world if Microsoft just disappeared. We had to answer for ourselves, what is this company about? Why do we exist?
+
 > ...three leadership principles - create clarity, generate energy, deliver success
+
 > A leader must see the external opportunities and the internal capability and culture - and all of the connections among them - and respond to them before they become obvious arts of the conventional wisdom. It's an art form, not a science. And a leader will not always get it right.
+
 > To stay relevant, our kids and their kids will need: empathy, education, creativity, judgement and accountability
 
 ## Takeaways
